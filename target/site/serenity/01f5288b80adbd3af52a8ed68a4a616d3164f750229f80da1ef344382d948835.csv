@@ -1,0 +1,8 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"Inicio de Sesion de usuario","Inicio de Sesion de usuario en la pagina web","SUCCESS","2025-10-07T21:40:54.2346017-05:00[America/Bogota]","0.0","13.73"
+"Modificacion datos de usuario","Inicio de Sesion y modificacion de datos de usuario en la pagina web","SUCCESS","2025-10-07T21:41:10.0479028-05:00[America/Bogota]","0.0","25.04"
+"Registro de Usuario","Registro de usuario en la pagina web","SUCCESS","2025-10-07T21:41:38.0644138-05:00[America/Bogota]","0.0","14.42"
+"Bonos de Regalo","Usuario navega en la pagina web de bonos de regalo","SUCCESS","2025-10-07T21:39:45.1782663-05:00[America/Bogota]","0.0","31.4"
+"Buscar Producto","Buscar Producto existente en la pagina web","SUCCESS","2025-10-07T21:40:33.5176743-05:00[America/Bogota]","0.0","18.44"
+"Seleccion de Bolsos","Seleccionar Bolsos de cartera en la pagina web","SUCCESS","2025-10-07T21:41:54.6266839-05:00[America/Bogota]","0.0","18.61"
+"Seleccion de Zapatos","Seleccionar zapatos de tenis en la pagina web","SUCCESS","2025-10-07T21:42:15.0958896-05:00[America/Bogota]","0.0","16.91"
